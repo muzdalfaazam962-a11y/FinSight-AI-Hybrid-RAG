@@ -1,0 +1,7 @@
+company,year,revenue_m,net_income_m,debt_m,fiscal_end,source
+Apple,2024,391035,93736,106629,2024-09-28,https://d18rn0p25nwr6d.cloudfront.net/CIK-0000320193/c636d8a7-8025-47d2-9b13-bcf5465343b3.html
+Apple,2025,416161,112010,98657,2025-09-27,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+Apple,2026,478834,132175,80111,2026-09-26,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+Microsoft,2024,245122,88136,51630,2024-06-30,https://www.microsoft.com/investor/reports/ar25/
+Microsoft,2025,281724,101832,43151,2025-06-30,https://www.microsoft.com/investor/reports/ar26/
+Microsoft,2026,331839,133749,40294,2026-06-30,https://www.microsoft.com/investor/reports/ar26/
